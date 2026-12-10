@@ -24,9 +24,3 @@ void printFactorial(int n){
     }
     return;
 }
-int main(){
-    int n;
-    scanf("%d", &n);
-    printFactorial(n);
-    return 0;
-}
