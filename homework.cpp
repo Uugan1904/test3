@@ -29,3 +29,10 @@ int function(int a, int b){
     }
     return narc_count;
 }
+int main(){
+    int a, b, count;
+    scanf("%d %d", &a, &b);
+    count = function(a, b);
+    printf("%d\n", count);
+    return 0;
+}
